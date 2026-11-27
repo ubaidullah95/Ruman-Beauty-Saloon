@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://YOUR-PRODUCTION-DOMAIN with the verified domain before publishing. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-PRODUCTION-DOMAIN/</loc></url>
+  <url><loc>https://YOUR-PRODUCTION-DOMAIN/services.html</loc></url>
+  <url><loc>https://YOUR-PRODUCTION-DOMAIN/about.html</loc></url>
+  <url><loc>https://YOUR-PRODUCTION-DOMAIN/gallery.html</loc></url>
+  <url><loc>https://YOUR-PRODUCTION-DOMAIN/contact.html</loc></url>
+ </urlset>

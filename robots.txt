@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Production domain is pending. Add the absolute Sitemap: https://YOUR-PRODUCTION-DOMAIN/sitemap.xml
+# after replacing the placeholder with the verified live hostname.
